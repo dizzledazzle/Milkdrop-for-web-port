@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">MilkDrop Studio</string>
+    <string name="engine_badge">OpenGL ES 3.0 + PCM Engine</string>
+    <string name="launch_subtitle">A mobile tribute to classic MilkDrop 2 &amp; Geiss visualizers — featuring a GPU ping-pong feedback warp loop, multi-pass bloom, beat-reactive waveforms, smooth preset morphs, and live mashups.</string>
+    <string name="launch_synth_title">Built-in Demo Synth</string>
+    <string name="launch_synth_desc">Zero files needed. Plays procedural synthwave, acid, and ambient tracks.</string>
+    <string name="launch_files_title">Local Audio Files</string>
+    <string name="launch_files_desc">Pick MP3, WAV, OGG, or FLAC tracks from your device storage.</string>
+    <string name="launch_mic_title">Microphone / Line-In</string>
+    <string name="launch_mic_desc">React live to instruments, voice, or room speakers.</string>
+    <string name="osd_locked">LOCKED</string>
+    <string name="osd_idle_sub">Idle Preview • Choose an audio source</string>
+    <string name="cd_prev_preset">Previous preset</string>
+    <string name="cd_next_preset">Next preset</string>
+    <string name="cd_random_preset">Random preset</string>
+    <string name="cd_mashup_preset">Mashup preset</string>
+    <string name="cd_lock_preset">Toggle preset lock</string>
+    <string name="cd_browser">Open preset browser and tweaker</string>
+    <string name="cd_toggle_osd">Toggle on-screen display</string>
+    <string name="cd_help">Show tips and controls</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_prev_track">Previous track</string>
+    <string name="cd_next_track">Next track</string>
+    <string name="cd_close">Close</string>
+    <string name="save_preset_dialog_title">Save Custom Preset</string>
+    <string name="save_preset_hint">Preset name</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+</resources>

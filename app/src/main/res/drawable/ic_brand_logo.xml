@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="240dp"
+    android:viewportWidth="200"
+    android:viewportHeight="240">
+
+    <!-- White Headphone Top Bridge (behind ears) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 76,58 A 66,66 0 0,1 124,58 L 119,73 A 50,50 0 0,0 81,73 Z" />
+
+    <!-- White Left Headphone Arch & Earcup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 59,70 C 37,82 23,100 21,122 L 35,122 C 37,104 47,91 63,82 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 19,112 L 33,112 L 33,154 L 19,154 C 15,154 15,112 19,112 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 11,121 L 15,121 L 15,145 L 11,145 Z" />
+
+    <!-- White Right Headphone Arch & Earcup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 141,70 C 163,82 177,100 179,122 L 165,122 C 163,104 153,91 137,82 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 181,112 L 167,112 L 167,154 L 181,154 C 185,154 185,112 181,112 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 189,121 L 185,121 L 185,145 L 189,145 Z" />
+
+    <!-- Cyan U-Shield Frame -->
+    <path
+        android:fillColor="#00DCFF"
+        android:pathData="M 37,114 C 37,107 51,107 51,114 L 51,148 C 51,175 74,193 100,202 C 126,193 149,175 149,148 L 149,114 C 149,107 163,107 163,114 L 163,150 C 163,184 134,205 100,218 C 66,205 37,184 37,150 Z" />
+
+    <!-- Cyan Rabbit Head & Ears with Cutouts -->
+    <path
+        android:fillColor="#00DCFF"
+        android:fillType="evenOdd"
+        android:pathData="
+            M 100,82
+            C 104,82 108,83 111,85
+            C 118,58 138,32 158,22
+            C 158,46 146,72 132,93
+            C 143,106 149,121 149,135
+            C 149,147 137,157 125,163
+            L 106,172
+            L 100,165
+            L 94,172
+            L 75,163
+            C 63,157 51,147 51,135
+            C 51,121 57,106 68,93
+            C 54,72 42,46 42,22
+            C 62,32 82,58 89,85
+            C 92,83 96,82 100,82 Z
+
+            M 82,81
+            C 74,60 61,44 50,37
+            C 52,53 62,71 72,87 Z
+
+            M 118,81
+            C 126,60 139,44 150,37
+            C 148,53 138,71 128,87 Z
+
+            M 63,126 L 80,131 L 82,141 L 67,141 L 61,134 Z
+
+            M 137,126 L 120,131 L 118,141 L 133,141 L 139,134 Z
+
+            M 88,151 Q 100,147 112,151 L 103,164 Q 100,166 97,164 Z
+        " />
+
+    <!-- Chin Accent -->
+    <path
+        android:fillColor="#00DCFF"
+        android:pathData="M 91,176 Q 100,171 109,176 Q 100,180 91,176 Z" />
+
+</vector>

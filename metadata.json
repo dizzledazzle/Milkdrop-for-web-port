@@ -1,0 +1,6 @@
+{
+  "name": "MilkDrop Studio",
+  "description": "Realtime OpenGL ES music visualizer with feedback warp shaders, bloom, procedural demo synth, local audio playback, and live preset tweaking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
